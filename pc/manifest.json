@@ -1,7 +1,7 @@
 {
-  "version": "1.5.2",
-  "notes": "根治 @成员 与群聊只回两句不干活问题：@成员全模式直接实战执行 + 队友回复内 @ 自动交接派发 + 升级 Agent 工具执行态识别与防早判",
-  "builtAt": "2026-12-26T12:29:58.477Z",
-  "sha256": "d53189bd6a9077d66b498f960507e1ce42697ea906149b74d5429315ef8fae67",
-  "patchUrl": "https://raw.githubusercontent.com/GaiNianK/musespace-updates/main/pc/MuseSpacePC-hotpatch-v1.5.2.mspatch"
+  "version": "1.6.0",
+  "notes": "方案一深度升级：同源 /api/session + /api/hatch/vm/wake 云端 VM 唤醒确认(24s轮询+401/403诊断) + 关闭后台节流与可见性保活 + 10分钟静默续租 + hatch-chat-cache 缓存直读 + 30s仍在发送中快败恢复 + 7MiB 多图预压缩与单号串行锁",
+  "builtAt": "2026-12-26T13:05:09.393Z",
+  "sha256": "9cc2e86bc4efbd518769d4039984fea0fcdf6503c3ea96fdb2fe266f28ff255a",
+  "patchUrl": "https://raw.githubusercontent.com/GaiNianK/musespace-updates/main/pc/MuseSpacePC-hotpatch-v1.6.0.mspatch"
 }

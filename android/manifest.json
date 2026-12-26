@@ -1,10 +1,10 @@
 {
   "version": "1.4.1",
   "patchVersion": "1.4.1",
-  "apkVersion": "1.6.4",
-  "notes": "彻底封死聊天室预热/派发时弹输入法（自定义 MuseWebView 硬锁 IME + 锁死底层容器焦点）+ 根治 @成员 与群聊只回两句不干活（@全模式实战执行 + 队友回复内 @ 自动交接 + 工具执行态识别防早判）",
-  "builtAt": "2026-12-26T12:31:30.000000+00:00",
+  "apkVersion": "1.7.0",
+  "notes": "方案一深度架构升级：同源 /api/session + /api/hatch/vm/wake 两段式唤醒云端 VM（留足 24s 轮询 + 401/403 精准诊断）+ 重写 onWindowVisibilityChanged 与可见性保活防后台冻结 + 10 分钟静默续租 + hatch-chat-cache 只读兜底 + 30s「仍在发送中」快败恢复 + 单号串行锁",
+  "builtAt": "2026-12-26T13:05:30.000000+00:00",
   "sha256": "",
   "patchUrl": "",
-  "apkUrl": "https://raw.githubusercontent.com/GaiNianK/musespace-updates/main/android/MuseSpace-v1.6.4-release.apk"
+  "apkUrl": "https://raw.githubusercontent.com/GaiNianK/musespace-updates/main/android/MuseSpace-v1.7.0-release.apk"
 }
