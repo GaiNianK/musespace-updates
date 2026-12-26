@@ -1,7 +1,7 @@
 {
-  "version": "1.6.2",
-  "notes": "修复 /api/session 返回 status=ASSIGNED 时误判状态且从未发送 POST /api/hatch/vm/wake 的根因（改读 vm_state + 强制等待 muse.ai 域名就绪 + 记录发送按钮诊断 + 日志扩容至 220 条）",
-  "builtAt": "2026-12-26T13:38:42.842Z",
-  "sha256": "e56798affbbb6b7152ac2b2740466db56bc42466d8ec93f7fe35b2da18437fd3",
-  "patchUrl": "https://raw.githubusercontent.com/GaiNianK/musespace-updates/main/pc/MuseSpacePC-fullpatch-v1.6.2.mspatch"
+  "version": "1.6.3",
+  "notes": "修复 PC 启动窗口 __domReady 未置位导致 15s 加载超时、隐藏工作区 visibility:hidden 导致误判找不到输入框 + 支持 contenteditable=plaintext-only + 补齐 domDiag 元素诊断与 vm_state=ASSIGNED 唤醒修复",
+  "builtAt": "2026-12-26T13:42:47.519Z",
+  "sha256": "f246122b904560a2b40a6cbf9ea93170aafe7d10bff9cb4fb3e35cbc2012f844",
+  "patchUrl": "https://raw.githubusercontent.com/GaiNianK/musespace-updates/main/pc/MuseSpacePC-fullpatch-v1.6.3.mspatch"
 }
