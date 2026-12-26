@@ -1,10 +1,10 @@
 {
   "version": "1.4.1",
   "patchVersion": "1.4.1",
-  "apkVersion": "1.7.2",
-  "notes": "根因修复：/api/session 返回 status=ASSIGNED 时改为读取真实 vm_state 并立即发送 POST /api/hatch/vm/wake（之前 wSent 一直为 false）+ 等待 muse.ai 域名就绪消除 WRONG_ORIGIN + 同代理 5 号并行唤醒提速 + 补齐发送按钮诊断与 220 条日志",
-  "builtAt": "2026-12-26T13:38:00.000000+00:00",
+  "apkVersion": "1.7.3",
+  "notes": "极速唤醒优化：实测 /api/session 返回 vm_state=UNKNOWN 且 wake 返回 200 WAKE_REQUESTED，现将 UNKNOWN 视为不确定态（不再空等 20s 重复 POST），收到一次 200 WAKE_REQUESTED 且页面就绪后约 1s 立即发消息，彻底告别假超时",
+  "builtAt": "2026-12-26T13:55:00.000000+00:00",
   "sha256": "",
   "patchUrl": "",
-  "apkUrl": "https://raw.githubusercontent.com/GaiNianK/musespace-updates/main/android/MuseSpace-v1.7.2-release.apk"
+  "apkUrl": "https://raw.githubusercontent.com/GaiNianK/musespace-updates/main/android/MuseSpace-v1.7.3-release.apk"
 }

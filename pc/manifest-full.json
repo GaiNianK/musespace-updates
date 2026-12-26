@@ -1,7 +1,7 @@
 {
-  "version": "1.6.3",
-  "notes": "修复 PC 启动窗口 __domReady 未置位导致 15s 加载超时、隐藏工作区 visibility:hidden 导致误判找不到输入框 + 支持 contenteditable=plaintext-only + 补齐 domDiag 元素诊断与 vm_state=ASSIGNED 唤醒修复",
-  "builtAt": "2026-12-26T13:42:47.519Z",
-  "sha256": "f246122b904560a2b40a6cbf9ea93170aafe7d10bff9cb4fb3e35cbc2012f844",
-  "patchUrl": "https://raw.githubusercontent.com/GaiNianK/musespace-updates/main/pc/MuseSpacePC-fullpatch-v1.6.3.mspatch"
+  "version": "1.6.4",
+  "notes": "极速唤醒优化：把 vm_state=UNKNOWN 视为不确定态而非永久休眠，收到一次 200 WAKE_REQUESTED 后约 1 秒直接放行发送（告别 20 秒空等和重复 POST），修复月白因末轮 dw=false 误判超时",
+  "builtAt": "2026-12-26T13:55:39.287Z",
+  "sha256": "5342bd6b304df7a2cfa7fba72297be1653a716303be03ddd26c0b06aac2b965a",
+  "patchUrl": "https://raw.githubusercontent.com/GaiNianK/musespace-updates/main/pc/MuseSpacePC-fullpatch-v1.6.4.mspatch"
 }
