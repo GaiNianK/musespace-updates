@@ -1,9 +1,9 @@
 {
-  "version": "1.4.1",
-  "apkVersion": "1.4.1",
-  "notes": "安卓端原生2D办公/居家场景、性能优化与增量脚本热更新",
-  "builtAt": "2026-12-26T05:25:14.742382+00:00",
+  "version": "1.4.2",
+  "apkVersion": "1.4.2",
+  "notes": "修复上传自定义头像裁剪弹窗确定键被挤出屏幕的问题（改为两行布局，确定使用此头像按钮始终可见）；修复模拟点击发送重复触发隐患",
+  "builtAt": "2026-12-26T08:17:07.693063+00:00",
   "sha256": "4cb46d870975ecb3de549a37745498a8dbba6d57359d572870287936e93d92e2",
   "patchUrl": "https://raw.githubusercontent.com/GaiNianK/musespace-updates/main/android/MuseSpace-mobile-hotpatch-v1.4.1.msmobilepatch",
-  "apkUrl": "https://raw.githubusercontent.com/GaiNianK/musespace-updates/main/android/MuseSpace-v1.4.1-release.apk"
+  "apkUrl": "https://raw.githubusercontent.com/GaiNianK/musespace-updates/main/android/MuseSpace-v1.4.2-release.apk"
 }
