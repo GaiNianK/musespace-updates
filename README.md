@@ -4,9 +4,9 @@
 
 ## 在线热更新源地址
 
-- **PC 端（Windows `MuseSpace PC` → 左侧栏 `⚡` 增量热更新中心）**
+- **PC 端（Windows `MuseSpace PC` → 左侧栏 `⚡` 一键更新中心）**
   ```text
-  https://raw.githubusercontent.com/GaiNianK/musespace-updates/main/pc/manifest.json
+  https://raw.githubusercontent.com/GaiNianK/musespace-updates/main/pc/manifest-full.json
   ```
 
 - **手机端（安卓 `MuseSpace` → 抽屉 → 全局设置 → `⚡ 增量热更新`）**
@@ -15,6 +15,6 @@
   ```
 
 ## 当前版本
-- PC 端全量更新包：`v1.4.0` (`pc/MuseSpacePC-fullpatch-v1.4.0.mspatch`)
+- PC 端全量更新包：`v1.5.0` (`pc/MuseSpacePC-fullpatch-v1.5.0.mspatch`)
 - 安卓端热更包：`v1.4.1` (`android/MuseSpace-mobile-hotpatch-v1.4.1.msmobilepatch`)
-- 安卓端 APK：`v1.5.0` (`android/MuseSpace-v1.5.0-release.apk`)
+- 安卓端 APK：`v1.6.0` (`android/MuseSpace-v1.6.0-release.apk`)

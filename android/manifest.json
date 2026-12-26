@@ -1,9 +1,9 @@
 {
-  "version": "1.5.0",
-  "apkVersion": "1.5.0",
-  "notes": "重做团队空间双模式：1.真实群聊（串行接力看前文、2-4句自然接话、快捷@点名、35s超时与单人跳过⏭）；2.主理人拆单干活（拆互不重复子任务→并行执行→主理人汇总交付）",
-  "builtAt": "2026-12-26T09:34:22.828086+00:00",
+  "version": "1.6.0",
+  "apkVersion": "1.6.0",
+  "notes": "团队空间全面升级：1.自定义提问身份与我的席位（老板/产品总监等）；2.常驻成员头像忙碌/空闲动态栏；3.更疏朗通透的对话排版；4.后台长任务完成自动回传聊天室 + 一键同步按钮",
+  "builtAt": "2026-12-26T10:33:00.000000+00:00",
   "sha256": "4cb46d870975ecb3de549a37745498a8dbba6d57359d572870287936e93d92e2",
   "patchUrl": "https://raw.githubusercontent.com/GaiNianK/musespace-updates/main/android/MuseSpace-mobile-hotpatch-v1.4.1.msmobilepatch",
-  "apkUrl": "https://raw.githubusercontent.com/GaiNianK/musespace-updates/main/android/MuseSpace-v1.5.0-release.apk"
+  "apkUrl": "https://raw.githubusercontent.com/GaiNianK/musespace-updates/main/android/MuseSpace-v1.6.0-release.apk"
 }

@@ -1,7 +1,7 @@
 {
-  "version": "1.4.0",
-  "notes": "MuseSpace PC v1.4.0 完整一键更新（含主进程与界面）",
-  "builtAt": "2026-12-26T09:33:08.673Z",
-  "sha256": "55418f80750620b8b883113dc79ed8028db2b86c45667d5309517b1353742c71",
-  "patchUrl": "https://raw.githubusercontent.com/GaiNianK/musespace-updates/main/pc/MuseSpacePC-fullpatch-v1.4.0.mspatch"
+  "version": "1.5.0",
+  "notes": "全新三栏通透团队聊天室（消除两侧空白、左右实时头像与忙碌/空闲动态雷达）+ 自定义提问身份与我的席位 + 修复未就绪报错与后台任务完成自动回传",
+  "builtAt": "2026-12-26T10:24:16.173Z",
+  "sha256": "3d49c4f88a8c1f1e9281d5baf217c44840ae118e5012a9e1238c10752f93ea9b",
+  "patchUrl": "https://raw.githubusercontent.com/GaiNianK/musespace-updates/main/pc/MuseSpacePC-fullpatch-v1.5.0.mspatch"
 }
