@@ -1,0 +1,9 @@
+{
+  "version": "1.4.1",
+  "apkVersion": "1.4.1",
+  "notes": "安卓端原生2D办公/居家场景、性能优化与增量脚本热更新",
+  "builtAt": "2026-12-26T05:25:14.742382+00:00",
+  "sha256": "4cb46d870975ecb3de549a37745498a8dbba6d57359d572870287936e93d92e2",
+  "patchUrl": "https://raw.githubusercontent.com/GaiNianK/musespace-updates/main/android/MuseSpace-mobile-hotpatch-v1.4.1.msmobilepatch",
+  "apkUrl": "https://raw.githubusercontent.com/GaiNianK/musespace-updates/main/android/MuseSpace-v1.4.1-release.apk"
+}

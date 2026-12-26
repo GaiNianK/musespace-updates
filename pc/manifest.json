@@ -1,0 +1,7 @@
+{
+  "version": "1.2.0",
+  "notes": "快手/自定义APP悬浮窗多开、跨窗图片视频拖拽传输、左侧账号左键菜单、磁吸分屏与双屏副窗支持",
+  "builtAt": "2026-12-26T05:58:17.283Z",
+  "sha256": "67ab89ab7a76f68515db60383719c8d5ca92707e96d0b2858b180af3de85deeb",
+  "patchUrl": "https://raw.githubusercontent.com/GaiNianK/musespace-updates/main/pc/MuseSpacePC-hotpatch-v1.2.0.mspatch"
+}
