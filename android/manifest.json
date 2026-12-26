@@ -1,9 +1,10 @@
 {
-  "version": "1.6.0",
-  "apkVersion": "1.6.0",
-  "notes": "团队空间全面升级：1.自定义提问身份与我的席位（老板/产品总监等）；2.常驻成员头像忙碌/空闲动态栏；3.更疏朗通透的对话排版；4.后台长任务完成自动回传聊天室 + 一键同步按钮",
-  "builtAt": "2026-12-26T10:33:00.000000+00:00",
-  "sha256": "4cb46d870975ecb3de549a37745498a8dbba6d57359d572870287936e93d92e2",
-  "patchUrl": "https://raw.githubusercontent.com/GaiNianK/musespace-updates/main/android/MuseSpace-mobile-hotpatch-v1.4.1.msmobilepatch",
-  "apkUrl": "https://raw.githubusercontent.com/GaiNianK/musespace-updates/main/android/MuseSpace-v1.6.0-release.apk"
+  "version": "1.4.1",
+  "patchVersion": "1.4.1",
+  "apkVersion": "1.6.1",
+  "notes": "修复安卓更新循环降级问题 + 新增应用内一键下载覆盖安装 APK + 团队空间自定义身份/常驻头像动态栏/后台任务完成自动回传",
+  "builtAt": "2026-12-26T10:50:00.000000+00:00",
+  "sha256": "",
+  "patchUrl": "",
+  "apkUrl": "https://raw.githubusercontent.com/GaiNianK/musespace-updates/main/android/MuseSpace-v1.6.1-release.apk"
 }
