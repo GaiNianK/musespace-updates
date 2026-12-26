@@ -1,7 +1,7 @@
 {
-  "version": "1.3.3",
-  "notes": "MuseSpace PC v1.3.3 完整一键更新（含主进程与界面）",
-  "builtAt": "2026-12-26T07:38:33.781Z",
-  "sha256": "8656d15653cf98dd54e0e0d83e9e02bdbee17f155624ee2acc7edcde7a0ac824",
-  "patchUrl": "https://raw.githubusercontent.com/GaiNianK/musespace-updates/main/pc/MuseSpacePC-fullpatch-v1.3.3.mspatch"
+  "version": "1.3.4",
+  "notes": "MuseSpace PC v1.3.4 完整一键更新（含主进程与界面）",
+  "builtAt": "2026-12-26T07:49:18.701Z",
+  "sha256": "bcd489431983f150449d4883c18e8f2ce9782ac05180eaae28c84a80517f0286",
+  "patchUrl": "https://raw.githubusercontent.com/GaiNianK/musespace-updates/main/pc/MuseSpacePC-fullpatch-v1.3.4.mspatch"
 }
