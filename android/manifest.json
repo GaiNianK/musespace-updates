@@ -1,10 +1,10 @@
 {
   "version": "1.4.1",
   "patchVersion": "1.4.1",
-  "apkVersion": "1.7.0",
-  "notes": "方案一深度架构升级：同源 /api/session + /api/hatch/vm/wake 两段式唤醒云端 VM（留足 24s 轮询 + 401/403 精准诊断）+ 重写 onWindowVisibilityChanged 与可见性保活防后台冻结 + 10 分钟静默续租 + hatch-chat-cache 只读兜底 + 30s「仍在发送中」快败恢复 + 单号串行锁",
-  "builtAt": "2026-12-26T13:05:30.000000+00:00",
+  "apkVersion": "1.7.1",
+  "notes": "修复 VM 唤醒误判（兼容 OK/AVAILABLE/AUTHENTICATED 等状态与 404/405 回退），消除 24s 假超时空转 + 工具栏新增横向滚动与「📋日志」一键复制脱敏诊断日志（不含 Cookie/Token/密码）",
+  "builtAt": "2026-12-26T13:25:00.000000+00:00",
   "sha256": "",
   "patchUrl": "",
-  "apkUrl": "https://raw.githubusercontent.com/GaiNianK/musespace-updates/main/android/MuseSpace-v1.7.0-release.apk"
+  "apkUrl": "https://raw.githubusercontent.com/GaiNianK/musespace-updates/main/android/MuseSpace-v1.7.1-release.apk"
 }

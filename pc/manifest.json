@@ -1,7 +1,7 @@
 {
-  "version": "1.6.0",
-  "notes": "方案一深度升级：同源 /api/session + /api/hatch/vm/wake 云端 VM 唤醒确认(24s轮询+401/403诊断) + 关闭后台节流与可见性保活 + 10分钟静默续租 + hatch-chat-cache 缓存直读 + 30s仍在发送中快败恢复 + 7MiB 多图预压缩与单号串行锁",
-  "builtAt": "2026-12-26T13:05:09.393Z",
-  "sha256": "9cc2e86bc4efbd518769d4039984fea0fcdf6503c3ea96fdb2fe266f28ff255a",
-  "patchUrl": "https://raw.githubusercontent.com/GaiNianK/musespace-updates/main/pc/MuseSpacePC-hotpatch-v1.6.0.mspatch"
+  "version": "1.6.1",
+  "notes": "修复 VM 唤醒误判导致 24s 假超时 + 双端新增一键复制脱敏诊断日志（📋 日志）精准定位 /api/session 与 /api/hatch/vm/wake 状态",
+  "builtAt": "2026-12-26T13:25:17.069Z",
+  "sha256": "a1772d1d9eee6cf5264f8aeb8457bc3b4cb72cd96219f3155dc88055ad59061b",
+  "patchUrl": "https://raw.githubusercontent.com/GaiNianK/musespace-updates/main/pc/MuseSpacePC-hotpatch-v1.6.1.mspatch"
 }
