@@ -15,5 +15,5 @@
   ```
 
 ## 当前版本
-- PC 端全量更新包：`v1.5.1` (`pc/MuseSpacePC-fullpatch-v1.5.1.mspatch`)
-- 安卓端 APK（含应用内一键下载安装）：`v1.6.3` (`android/MuseSpace-v1.6.3-release.apk`)
+- PC 端全量更新包：`v1.5.2` (`pc/MuseSpacePC-fullpatch-v1.5.2.mspatch`)
+- 安卓端 APK（含应用内一键下载安装）：`v1.6.4` (`android/MuseSpace-v1.6.4-release.apk`)

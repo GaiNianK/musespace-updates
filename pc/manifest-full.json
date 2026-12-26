@@ -1,7 +1,7 @@
 {
-  "version": "1.5.1",
-  "notes": "根治空闲预热与仍在发送中（模拟真实点击聊天界面+输入框，1~2s预热+自动激活）+ 聊天室完整支持接收/展示图片、视频、文件与一键授权按钮 + 聊天室支持上传/粘贴/拖入图片和文件发给 Muse",
-  "builtAt": "2026-12-26T11:17:08.417Z",
-  "sha256": "2be795e6b78366e5d896ede57cf2189f3e140082096c69705cf4675ddec1772e",
-  "patchUrl": "https://raw.githubusercontent.com/GaiNianK/musespace-updates/main/pc/MuseSpacePC-fullpatch-v1.5.1.mspatch"
+  "version": "1.5.2",
+  "notes": "根治 @成员 与群聊只回两句不干活问题：@成员全模式直接实战执行 + 队友回复内 @ 自动交接派发 + 升级 Agent 工具执行态识别与防早判",
+  "builtAt": "2026-12-26T12:29:58.477Z",
+  "sha256": "ad7ab5cbdc5b59a589137ef05911aba0bebe68e7616e110e4b1d9bf15d6d3de1",
+  "patchUrl": "https://raw.githubusercontent.com/GaiNianK/musespace-updates/main/pc/MuseSpacePC-fullpatch-v1.5.2.mspatch"
 }
