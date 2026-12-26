@@ -1,10 +1,10 @@
 {
   "version": "1.4.1",
   "patchVersion": "1.4.1",
-  "apkVersion": "1.6.2",
-  "notes": "根治空闲预热与仍在发送中（模拟真实点击聊天界面+输入框，1~2s预热+自动激活+一键预热全员）+ 聊天室完整支持接收/展示图片、视频、文件与一键授权按钮 + 聊天室支持上传图片/视频/文件发给 Muse",
-  "builtAt": "2026-12-26T11:28:30.000000+00:00",
+  "apkVersion": "1.6.3",
+  "notes": "修复安卓预热弹出输入法问题：预热改为仅轻触聊天主画面空白区并禁止背景 WebView 抢占焦点，完全不弹键盘（保留 1~2s 预热、防卡仍在发送中、双向图片/视频/文件与一键授权）",
+  "builtAt": "2026-12-26T12:02:00.000000+00:00",
   "sha256": "",
   "patchUrl": "",
-  "apkUrl": "https://raw.githubusercontent.com/GaiNianK/musespace-updates/main/android/MuseSpace-v1.6.2-release.apk"
+  "apkUrl": "https://raw.githubusercontent.com/GaiNianK/musespace-updates/main/android/MuseSpace-v1.6.3-release.apk"
 }
