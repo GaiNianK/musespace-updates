@@ -1,7 +1,7 @@
 {
-  "version": "1.5.0",
-  "notes": "全新三栏通透团队聊天室（消除两侧空白、左右实时头像与忙碌/空闲动态雷达）+ 自定义提问身份与我的席位 + 修复未就绪报错与后台任务完成自动回传",
-  "builtAt": "2026-12-26T10:24:16.173Z",
-  "sha256": "3d49c4f88a8c1f1e9281d5baf217c44840ae118e5012a9e1238c10752f93ea9b",
-  "patchUrl": "https://raw.githubusercontent.com/GaiNianK/musespace-updates/main/pc/MuseSpacePC-fullpatch-v1.5.0.mspatch"
+  "version": "1.5.1",
+  "notes": "根治空闲预热与仍在发送中（模拟真实点击聊天界面+输入框，1~2s预热+自动激活）+ 聊天室完整支持接收/展示图片、视频、文件与一键授权按钮 + 聊天室支持上传/粘贴/拖入图片和文件发给 Muse",
+  "builtAt": "2026-12-26T11:17:08.417Z",
+  "sha256": "2be795e6b78366e5d896ede57cf2189f3e140082096c69705cf4675ddec1772e",
+  "patchUrl": "https://raw.githubusercontent.com/GaiNianK/musespace-updates/main/pc/MuseSpacePC-fullpatch-v1.5.1.mspatch"
 }

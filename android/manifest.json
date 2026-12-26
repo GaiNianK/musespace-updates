@@ -1,10 +1,10 @@
 {
   "version": "1.4.1",
   "patchVersion": "1.4.1",
-  "apkVersion": "1.6.1",
-  "notes": "修复安卓更新循环降级问题 + 新增应用内一键下载覆盖安装 APK + 团队空间自定义身份/常驻头像动态栏/后台任务完成自动回传",
-  "builtAt": "2026-12-26T10:50:00.000000+00:00",
+  "apkVersion": "1.6.2",
+  "notes": "根治空闲预热与仍在发送中（模拟真实点击聊天界面+输入框，1~2s预热+自动激活+一键预热全员）+ 聊天室完整支持接收/展示图片、视频、文件与一键授权按钮 + 聊天室支持上传图片/视频/文件发给 Muse",
+  "builtAt": "2026-12-26T11:28:30.000000+00:00",
   "sha256": "",
   "patchUrl": "",
-  "apkUrl": "https://raw.githubusercontent.com/GaiNianK/musespace-updates/main/android/MuseSpace-v1.6.1-release.apk"
+  "apkUrl": "https://raw.githubusercontent.com/GaiNianK/musespace-updates/main/android/MuseSpace-v1.6.2-release.apk"
 }
