@@ -1,10 +1,10 @@
 {
   "version": "1.4.1",
   "patchVersion": "1.4.1",
-  "apkVersion": "1.7.1",
-  "notes": "修复 VM 唤醒误判（兼容 OK/AVAILABLE/AUTHENTICATED 等状态与 404/405 回退），消除 24s 假超时空转 + 工具栏新增横向滚动与「📋日志」一键复制脱敏诊断日志（不含 Cookie/Token/密码）",
-  "builtAt": "2026-12-26T13:25:00.000000+00:00",
+  "apkVersion": "1.7.2",
+  "notes": "根因修复：/api/session 返回 status=ASSIGNED 时改为读取真实 vm_state 并立即发送 POST /api/hatch/vm/wake（之前 wSent 一直为 false）+ 等待 muse.ai 域名就绪消除 WRONG_ORIGIN + 同代理 5 号并行唤醒提速 + 补齐发送按钮诊断与 220 条日志",
+  "builtAt": "2026-12-26T13:38:00.000000+00:00",
   "sha256": "",
   "patchUrl": "",
-  "apkUrl": "https://raw.githubusercontent.com/GaiNianK/musespace-updates/main/android/MuseSpace-v1.7.1-release.apk"
+  "apkUrl": "https://raw.githubusercontent.com/GaiNianK/musespace-updates/main/android/MuseSpace-v1.7.2-release.apk"
 }

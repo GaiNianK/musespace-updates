@@ -1,7 +1,7 @@
 {
-  "version": "1.6.1",
-  "notes": "修复 VM 唤醒误判导致 24s 假超时 + 双端新增一键复制脱敏诊断日志（📋 日志）精准定位 /api/session 与 /api/hatch/vm/wake 状态",
-  "builtAt": "2026-12-26T13:25:17.069Z",
-  "sha256": "a1772d1d9eee6cf5264f8aeb8457bc3b4cb72cd96219f3155dc88055ad59061b",
-  "patchUrl": "https://raw.githubusercontent.com/GaiNianK/musespace-updates/main/pc/MuseSpacePC-hotpatch-v1.6.1.mspatch"
+  "version": "1.6.2",
+  "notes": "修复 /api/session 返回 status=ASSIGNED 时误判状态且从未发送 POST /api/hatch/vm/wake 的根因（改读 vm_state + 强制等待 muse.ai 域名就绪 + 记录发送按钮诊断 + 日志扩容至 220 条）",
+  "builtAt": "2026-12-26T13:38:42.842Z",
+  "sha256": "7b54ab7b3406c0274febe1873b05c973a2e2ffe0d547daacc9d2f4aad5a183b6",
+  "patchUrl": "https://raw.githubusercontent.com/GaiNianK/musespace-updates/main/pc/MuseSpacePC-hotpatch-v1.6.2.mspatch"
 }
