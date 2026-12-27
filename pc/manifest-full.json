@@ -1,7 +1,7 @@
 {
-  "version": "1.6.9",
-  "notes": "修复长回复/滚动裁切漏抓(如蜜桃65s超时与msgCnt=0)、新增90s唤醒缓存免重复等待3s、补充PC超时诊断日志",
-  "builtAt": "2026-12-27T02:06:29.587Z",
-  "sha256": "53ff04702d991209623dad905b8a85f2c9098caa9a74e084ca5b593677c21fe7",
-  "patchUrl": "https://raw.githubusercontent.com/GaiNianK/musespace-updates/main/pc/MuseSpacePC-fullpatch-v1.6.9.mspatch"
+  "version": "1.6.10",
+  "notes": "① 彻底修复聊天室误把我们自己派发的「你:【Muse 团队协同】…」提示词当成成员回复显示并滚雪球的问题；② 修复聊天室视频/语音无法播放（支持 Muse 原视频同源认证拉取本地缓存、原生播放器播放与一键保存原视频）",
+  "builtAt": "2026-12-27T02:34:18.103Z",
+  "sha256": "f7c060e6af0082385c8e9f223df6e51fc9831d216f4d5daf299308230ea16dc4",
+  "patchUrl": "https://raw.githubusercontent.com/GaiNianK/musespace-updates/main/pc/MuseSpacePC-fullpatch-v1.6.10.mspatch"
 }

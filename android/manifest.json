@@ -1,10 +1,10 @@
 {
   "version": "1.4.1",
   "patchVersion": "1.4.1",
-  "apkVersion": "1.7.8",
-  "notes": "① 修复长回复或轻微滚动裁切导致漏抓（放宽 collectMessageBlocks 高度/字数/视口交集条件，同步修复边缘图片/视频/文件漏抓）；② 新增 90 秒唤醒缓存，刚唤醒过的账号免重复等 3 秒直接秒发",
-  "builtAt": "2026-12-27T02:09:00.000000+00:00",
+  "apkVersion": "1.7.9",
+  "notes": "① 彻底修复聊天室误把我们自己派发的「你:【Muse 团队协同】…」任务指令当成成员回复显示并滚雪球的问题；② 修复聊天室视频无法播放（支持 Muse 原视频同源认证拉取本地缓存、全屏原生播放器 + 一键保存原视频到相册）",
+  "builtAt": "2026-12-27T02:34:00.000000+00:00",
   "sha256": "",
   "patchUrl": "",
-  "apkUrl": "https://raw.githubusercontent.com/GaiNianK/musespace-updates/main/android/MuseSpace-v1.7.8-release.apk"
+  "apkUrl": "https://raw.githubusercontent.com/GaiNianK/musespace-updates/main/android/MuseSpace-v1.7.9-release.apk"
 }
