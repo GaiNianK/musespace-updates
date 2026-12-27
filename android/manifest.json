@@ -1,10 +1,10 @@
 {
   "version": "1.4.1",
   "patchVersion": "1.4.1",
-  "apkVersion": "1.7.4",
-  "notes": "双重大修复：① 彻底修复月白把消息写进文件编辑器并误点「hatch-file-editor-save 保存」的问题（严格跳过 file-editor/code-editor/monaco/保存按钮，优先选择聊天输入框）；② 包含 v1.7.3 极速唤醒（vm_state=UNKNOWN 收到 200 WAKE_REQUESTED 后约 1s 放行）",
-  "builtAt": "2026-12-26T14:00:00.000000+00:00",
+  "apkVersion": "1.7.5",
+  "notes": "① 高清图片(1280px webp 0.92)+懒加载视频卡片；② 支持语音/音频消息卡片；③ 支持 A/B/C/D 选项卡同步与一键点击回传；④ 增强文件卡片显示（含扩展名与打开/下载提示）；⑤ 移除圆桌讨论轮次上限；⑥ 全新 Apple/Google 风格分组卡片式「全局设置」；⑦ 加固本地代理 bypass 规则并补充与系统 VPN 冲突说明",
+  "builtAt": "2026-12-27T01:09:00.000000+00:00",
   "sha256": "",
   "patchUrl": "",
-  "apkUrl": "https://raw.githubusercontent.com/GaiNianK/musespace-updates/main/android/MuseSpace-v1.7.4-release.apk"
+  "apkUrl": "https://raw.githubusercontent.com/GaiNianK/musespace-updates/main/android/MuseSpace-v1.7.5-release.apk"
 }

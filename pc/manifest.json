@@ -1,7 +1,7 @@
 {
-  "version": "1.6.5",
-  "notes": "双端修复：严格排除 hatch-file-editor 文件编辑器输入框和「保存」按钮（解决月白误把任务填进编辑器），优先锁定真实聊天输入框",
-  "builtAt": "2026-12-26T14:00:36.721Z",
-  "sha256": "cd0a97cad768d7f1f2b6644334735a8d831b4dfb0bac1d30b60062bc797c8eb2",
-  "patchUrl": "https://raw.githubusercontent.com/GaiNianK/musespace-updates/main/pc/MuseSpacePC-hotpatch-v1.6.5.mspatch"
+  "version": "1.6.6",
+  "notes": "高清图(1280px)+懒加载视频、语音消息、A/B/C/D选项卡一键点击、文件卡片增强、IPv6本地代理bypass加固",
+  "builtAt": "2026-12-27T01:07:04.395Z",
+  "sha256": "cb461b1c3e84266aa19522b5e87ccf3f64fc476affa554a06cb8ef45571fbc93",
+  "patchUrl": "https://raw.githubusercontent.com/GaiNianK/musespace-updates/main/pc/MuseSpacePC-hotpatch-v1.6.6.mspatch"
 }
