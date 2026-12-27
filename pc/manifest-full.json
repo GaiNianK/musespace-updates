@@ -1,7 +1,7 @@
 {
-  "version": "1.6.7",
-  "notes": "修复状态更新延迟(收紧isGenerating+9s冻结判定)、精简冗余提示词、更新源内置一键检查",
-  "builtAt": "2026-12-27T01:35:27.054Z",
-  "sha256": "4e507783eb071261f74af35ce1cb1726bde608ce260ce2c68afe66d717f2793e",
-  "patchUrl": "https://raw.githubusercontent.com/GaiNianK/musespace-updates/main/pc/MuseSpacePC-fullpatch-v1.6.7.mspatch"
+  "version": "1.6.8",
+  "notes": "修复多权限弹窗漏显+新增始终允许三按钮、提取无压缩原图+无边框全屏缩放预览与直接保存",
+  "builtAt": "2026-12-27T01:51:09.526Z",
+  "sha256": "cf90006b5ff5c330e4ade75a4887a60383d5006bd61395533aae711d420780b1",
+  "patchUrl": "https://raw.githubusercontent.com/GaiNianK/musespace-updates/main/pc/MuseSpacePC-fullpatch-v1.6.8.mspatch"
 }

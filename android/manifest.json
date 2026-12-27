@@ -1,10 +1,10 @@
 {
   "version": "1.4.1",
   "patchVersion": "1.4.1",
-  "apkVersion": "1.7.6",
-  "notes": "① 修复状态更新延迟（收紧 isGenerating 避免正文误判 + 9s 内容未变自动完成，彻底解决晚棠/慕晴/蜜桃卡 65s）；② 精简冗余提示（去掉 VM/预热/第 X/3 步等多余文案）；③ 主题颜色收纳进「全局设置」并移除侧边栏独立按钮，全局设置面板随深/浅主题实时配色；④ 官方更新源已内置，点「立即检查在线更新」即可，无需手动粘贴链接",
-  "builtAt": "2026-12-27T01:39:00.000000+00:00",
+  "apkVersion": "1.7.7",
+  "notes": "① 修复成员申请权限卡片只弹一两个、其余漏弹问题（取消 inputTop 截断、多卡扫描、弹窗遮挡输入框也能弹出、点完 850ms 自动拉起下一张）；② 授权卡新增三按钮：✓ 允许 / ★ 始终允许 / ✕ 拒绝/取消；③ 提取原图无压缩模糊（支持直接显示 https 与 data 图片）；④ 改为无边框全屏黑底大图预览，支持双指捏合缩放/双击放大/拖拽，一键保存原图到系统相册",
+  "builtAt": "2026-12-27T01:52:00.000000+00:00",
   "sha256": "",
   "patchUrl": "",
-  "apkUrl": "https://raw.githubusercontent.com/GaiNianK/musespace-updates/main/android/MuseSpace-v1.7.6-release.apk"
+  "apkUrl": "https://raw.githubusercontent.com/GaiNianK/musespace-updates/main/android/MuseSpace-v1.7.7-release.apk"
 }
