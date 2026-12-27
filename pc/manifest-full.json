@@ -1,7 +1,7 @@
 {
-  "version": "1.6.8",
-  "notes": "修复多权限弹窗漏显+新增始终允许三按钮、提取无压缩原图+无边框全屏缩放预览与直接保存",
-  "builtAt": "2026-12-27T01:51:09.526Z",
-  "sha256": "cf90006b5ff5c330e4ade75a4887a60383d5006bd61395533aae711d420780b1",
-  "patchUrl": "https://raw.githubusercontent.com/GaiNianK/musespace-updates/main/pc/MuseSpacePC-fullpatch-v1.6.8.mspatch"
+  "version": "1.6.9",
+  "notes": "修复长回复/滚动裁切漏抓(如蜜桃65s超时与msgCnt=0)、新增90s唤醒缓存免重复等待3s、补充PC超时诊断日志",
+  "builtAt": "2026-12-27T02:06:29.587Z",
+  "sha256": "53ff04702d991209623dad905b8a85f2c9098caa9a74e084ca5b593677c21fe7",
+  "patchUrl": "https://raw.githubusercontent.com/GaiNianK/musespace-updates/main/pc/MuseSpacePC-fullpatch-v1.6.9.mspatch"
 }

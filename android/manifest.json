@@ -1,10 +1,10 @@
 {
   "version": "1.4.1",
   "patchVersion": "1.4.1",
-  "apkVersion": "1.7.7",
-  "notes": "① 修复成员申请权限卡片只弹一两个、其余漏弹问题（取消 inputTop 截断、多卡扫描、弹窗遮挡输入框也能弹出、点完 850ms 自动拉起下一张）；② 授权卡新增三按钮：✓ 允许 / ★ 始终允许 / ✕ 拒绝/取消；③ 提取原图无压缩模糊（支持直接显示 https 与 data 图片）；④ 改为无边框全屏黑底大图预览，支持双指捏合缩放/双击放大/拖拽，一键保存原图到系统相册",
-  "builtAt": "2026-12-27T01:52:00.000000+00:00",
+  "apkVersion": "1.7.8",
+  "notes": "① 修复长回复或轻微滚动裁切导致漏抓（放宽 collectMessageBlocks 高度/字数/视口交集条件，同步修复边缘图片/视频/文件漏抓）；② 新增 90 秒唤醒缓存，刚唤醒过的账号免重复等 3 秒直接秒发",
+  "builtAt": "2026-12-27T02:09:00.000000+00:00",
   "sha256": "",
   "patchUrl": "",
-  "apkUrl": "https://raw.githubusercontent.com/GaiNianK/musespace-updates/main/android/MuseSpace-v1.7.7-release.apk"
+  "apkUrl": "https://raw.githubusercontent.com/GaiNianK/musespace-updates/main/android/MuseSpace-v1.7.8-release.apk"
 }
