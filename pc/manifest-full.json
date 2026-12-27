@@ -1,7 +1,7 @@
 {
   "version": "1.6.11",
-  "notes": "修复动态头像视频误抓进回复附件，并支持聊天室动态视频头像",
-  "builtAt": "2026-12-27T06:02:31.286Z",
-  "sha256": "be8ed0609b1d65eca3cf768af323107d90adbe004841f0abc8ea64fc2d7dd29d",
+  "notes": "MuseSpace PC v1.6.11 自动云端发布",
+  "builtAt": "2026-12-27T07:11:26.216Z",
+  "sha256": "ccc6015047c89cafce3f75b356d678203e522bb701023fb71660ca7279545200",
   "patchUrl": "https://raw.githubusercontent.com/GaiNianK/musespace-updates/main/pc/MuseSpacePC-fullpatch-v1.6.11.mspatch"
 }
