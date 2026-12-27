@@ -1,10 +1,10 @@
 {
-  "version": "1.4.1",
-  "patchVersion": "1.4.1",
+  "version": "1.7.10",
+  "patchVersion": "1.7.10",
   "apkVersion": "1.7.9",
-  "notes": "① 彻底修复聊天室误把我们自己派发的「你:【Muse 团队协同】…」任务指令当成成员回复显示并滚雪球的问题；② 修复聊天室视频无法播放（支持 Muse 原视频同源认证拉取本地缓存、全屏原生播放器 + 一键保存原视频到相册）",
+  "notes": "修复聊天室误把 Muse 动态头像视频当成回复附件回传的问题（注：动态视频头像 UI 需安装 v1.7.10 APK）",
   "builtAt": "2026-12-27T02:34:00.000000+00:00",
-  "sha256": "",
-  "patchUrl": "",
+  "sha256": "40e6226722694859a484739000b438ff46643809ea8f13db25c2f32e657e35b1",
+  "patchUrl": "https://raw.githubusercontent.com/GaiNianK/musespace-updates/main/android/MuseSpace-mobile-hotpatch-v1.7.10.msmobilepatch",
   "apkUrl": "https://raw.githubusercontent.com/GaiNianK/musespace-updates/main/android/MuseSpace-v1.7.9-release.apk"
 }

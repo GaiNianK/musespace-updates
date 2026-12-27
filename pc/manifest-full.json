@@ -1,7 +1,7 @@
 {
-  "version": "1.6.10",
-  "notes": "① 彻底修复聊天室误把我们自己派发的「你:【Muse 团队协同】…」提示词当成成员回复显示并滚雪球的问题；② 修复聊天室视频/语音无法播放（支持 Muse 原视频同源认证拉取本地缓存、原生播放器播放与一键保存原视频）",
-  "builtAt": "2026-12-27T02:34:18.103Z",
-  "sha256": "f7c060e6af0082385c8e9f223df6e51fc9831d216f4d5daf299308230ea16dc4",
-  "patchUrl": "https://raw.githubusercontent.com/GaiNianK/musespace-updates/main/pc/MuseSpacePC-fullpatch-v1.6.10.mspatch"
+  "version": "1.6.11",
+  "notes": "修复动态头像视频误抓进回复附件，并支持聊天室动态视频头像",
+  "builtAt": "2026-12-27T06:02:31.286Z",
+  "sha256": "be8ed0609b1d65eca3cf768af323107d90adbe004841f0abc8ea64fc2d7dd29d",
+  "patchUrl": "https://raw.githubusercontent.com/GaiNianK/musespace-updates/main/pc/MuseSpacePC-fullpatch-v1.6.11.mspatch"
 }
