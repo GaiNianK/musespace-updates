@@ -3,7 +3,7 @@
   "patchVersion": "1.7.10",
   "apkVersion": "1.7.10",
   "notes": "MuseSpace 安卓端 v1.7.10（自动云端编译发布）",
-  "builtAt": "2026-12-27T07:02:05.873629+00:00",
+  "builtAt": "2026-12-27T08:02:24.452998+00:00",
   "sha256": "40e6226722694859a484739000b438ff46643809ea8f13db25c2f32e657e35b1",
   "patchUrl": "https://raw.githubusercontent.com/GaiNianK/musespace-updates/main/android/MuseSpace-mobile-hotpatch-v1.7.10.msmobilepatch",
   "apkUrl": "https://raw.githubusercontent.com/GaiNianK/musespace-updates/main/android/MuseSpace-v1.7.10-release.apk"
