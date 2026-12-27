@@ -1,10 +1,10 @@
 {
   "version": "1.4.1",
   "patchVersion": "1.4.1",
-  "apkVersion": "1.7.3",
-  "notes": "极速唤醒优化：实测 /api/session 返回 vm_state=UNKNOWN 且 wake 返回 200 WAKE_REQUESTED，现将 UNKNOWN 视为不确定态（不再空等 20s 重复 POST），收到一次 200 WAKE_REQUESTED 且页面就绪后约 1s 立即发消息，彻底告别假超时",
-  "builtAt": "2026-12-26T13:55:00.000000+00:00",
+  "apkVersion": "1.7.4",
+  "notes": "双重大修复：① 彻底修复月白把消息写进文件编辑器并误点「hatch-file-editor-save 保存」的问题（严格跳过 file-editor/code-editor/monaco/保存按钮，优先选择聊天输入框）；② 包含 v1.7.3 极速唤醒（vm_state=UNKNOWN 收到 200 WAKE_REQUESTED 后约 1s 放行）",
+  "builtAt": "2026-12-26T14:00:00.000000+00:00",
   "sha256": "",
   "patchUrl": "",
-  "apkUrl": "https://raw.githubusercontent.com/GaiNianK/musespace-updates/main/android/MuseSpace-v1.7.3-release.apk"
+  "apkUrl": "https://raw.githubusercontent.com/GaiNianK/musespace-updates/main/android/MuseSpace-v1.7.4-release.apk"
 }

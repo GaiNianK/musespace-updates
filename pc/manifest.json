@@ -1,7 +1,7 @@
 {
-  "version": "1.6.4",
-  "notes": "极速唤醒优化：把 vm_state=UNKNOWN 视为不确定态而非永久休眠，收到一次 200 WAKE_REQUESTED 后约 1 秒直接放行发送（告别 20 秒空等和重复 POST），修复月白因末轮 dw=false 误判超时",
-  "builtAt": "2026-12-26T13:55:39.287Z",
-  "sha256": "4f78e86783dd29674cc9589ab18967212aac84908e23660e16f8f7490417febf",
-  "patchUrl": "https://raw.githubusercontent.com/GaiNianK/musespace-updates/main/pc/MuseSpacePC-hotpatch-v1.6.4.mspatch"
+  "version": "1.6.5",
+  "notes": "双端修复：严格排除 hatch-file-editor 文件编辑器输入框和「保存」按钮（解决月白误把任务填进编辑器），优先锁定真实聊天输入框",
+  "builtAt": "2026-12-26T14:00:36.721Z",
+  "sha256": "cd0a97cad768d7f1f2b6644334735a8d831b4dfb0bac1d30b60062bc797c8eb2",
+  "patchUrl": "https://raw.githubusercontent.com/GaiNianK/musespace-updates/main/pc/MuseSpacePC-hotpatch-v1.6.5.mspatch"
 }
