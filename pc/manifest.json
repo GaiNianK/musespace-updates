@@ -1,7 +1,7 @@
 {
-  "version": "1.6.6",
-  "notes": "高清图(1280px)+懒加载视频、语音消息、A/B/C/D选项卡一键点击、文件卡片增强、IPv6本地代理bypass加固",
-  "builtAt": "2026-12-27T01:07:04.395Z",
-  "sha256": "cb461b1c3e84266aa19522b5e87ccf3f64fc476affa554a06cb8ef45571fbc93",
-  "patchUrl": "https://raw.githubusercontent.com/GaiNianK/musespace-updates/main/pc/MuseSpacePC-hotpatch-v1.6.6.mspatch"
+  "version": "1.6.7",
+  "notes": "修复状态更新延迟(收紧isGenerating+9s冻结判定)、精简冗余提示词、更新源内置一键检查",
+  "builtAt": "2026-12-27T01:35:27.054Z",
+  "sha256": "d24d9987657856b1a58075892fcf3709e5b208a174c4d817f21b35718ab8db9b",
+  "patchUrl": "https://raw.githubusercontent.com/GaiNianK/musespace-updates/main/pc/MuseSpacePC-hotpatch-v1.6.7.mspatch"
 }

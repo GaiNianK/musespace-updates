@@ -1,10 +1,10 @@
 {
   "version": "1.4.1",
   "patchVersion": "1.4.1",
-  "apkVersion": "1.7.5",
-  "notes": "① 高清图片(1280px webp 0.92)+懒加载视频卡片；② 支持语音/音频消息卡片；③ 支持 A/B/C/D 选项卡同步与一键点击回传；④ 增强文件卡片显示（含扩展名与打开/下载提示）；⑤ 移除圆桌讨论轮次上限；⑥ 全新 Apple/Google 风格分组卡片式「全局设置」；⑦ 加固本地代理 bypass 规则并补充与系统 VPN 冲突说明",
-  "builtAt": "2026-12-27T01:09:00.000000+00:00",
+  "apkVersion": "1.7.6",
+  "notes": "① 修复状态更新延迟（收紧 isGenerating 避免正文误判 + 9s 内容未变自动完成，彻底解决晚棠/慕晴/蜜桃卡 65s）；② 精简冗余提示（去掉 VM/预热/第 X/3 步等多余文案）；③ 主题颜色收纳进「全局设置」并移除侧边栏独立按钮，全局设置面板随深/浅主题实时配色；④ 官方更新源已内置，点「立即检查在线更新」即可，无需手动粘贴链接",
+  "builtAt": "2026-12-27T01:39:00.000000+00:00",
   "sha256": "",
   "patchUrl": "",
-  "apkUrl": "https://raw.githubusercontent.com/GaiNianK/musespace-updates/main/android/MuseSpace-v1.7.5-release.apk"
+  "apkUrl": "https://raw.githubusercontent.com/GaiNianK/musespace-updates/main/android/MuseSpace-v1.7.6-release.apk"
 }
