@@ -1,10 +1,10 @@
 {
-  "version": "1.7.11",
-  "patchVersion": "1.7.11",
-  "apkVersion": "1.7.11",
-  "notes": "MuseSpace 安卓端 v1.7.11（自动云端编译发布）",
-  "builtAt": "2026-12-27T08:11:20.456377+00:00",
-  "sha256": "40e6226722694859a484739000b438ff46643809ea8f13db25c2f32e657e35b1",
-  "patchUrl": "https://raw.githubusercontent.com/GaiNianK/musespace-updates/main/android/MuseSpace-mobile-hotpatch-v1.7.11.msmobilepatch",
-  "apkUrl": "https://raw.githubusercontent.com/GaiNianK/musespace-updates/main/android/MuseSpace-v1.7.11-release.apk"
+  "version": "1.7.12",
+  "patchVersion": "1.7.12",
+  "apkVersion": "1.7.12",
+  "notes": "MuseSpace 安卓端 v1.7.12（自动云端编译发布）",
+  "builtAt": "2026-12-27T08:46:23.089956+00:00",
+  "sha256": "17f506df2015c471858a47f64f04be5fa3273cca5f4b766d9403f94d7b0029fb",
+  "patchUrl": "https://raw.githubusercontent.com/GaiNianK/musespace-updates/main/android/MuseSpace-mobile-hotpatch-v1.7.12.msmobilepatch",
+  "apkUrl": "https://raw.githubusercontent.com/GaiNianK/musespace-updates/main/android/MuseSpace-v1.7.12-release.apk"
 }
