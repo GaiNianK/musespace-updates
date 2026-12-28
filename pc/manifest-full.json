@@ -1,7 +1,7 @@
 {
-  "version": "1.6.23",
-  "notes": "MuseSpace PC v1.6.23 自动云端发布",
-  "builtAt": "2026-12-27T15:33:35.922Z",
-  "sha256": "1ef2e2a9b519f821e34e8dce6947e1c3f3200fd4d347ff6c115a8922df200c4b",
-  "patchUrl": "https://raw.githubusercontent.com/GaiNianK/musespace-updates/main/pc/MuseSpacePC-fullpatch-v1.6.23.mspatch"
+  "version": "1.6.24",
+  "notes": "MuseSpace PC v1.6.24 自动云端发布",
+  "builtAt": "2026-12-28T04:50:20.007Z",
+  "sha256": "88429721c48003ed76f0cfb53df0d9c6e38bde0300cc94e92dec545fdc014245",
+  "patchUrl": "https://raw.githubusercontent.com/GaiNianK/musespace-updates/main/pc/MuseSpacePC-fullpatch-v1.6.24.mspatch"
 }
